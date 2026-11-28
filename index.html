@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DJ Yaks · Música católica y divulgación provida</title>
+<meta name="description" content="DJ Yaks: canciones católicas que se rezan cantando. DJ Yaks Provida: argumentos claros para defender la vida, creas o no. Spotify, YouTube, Instagram y TikTok.">
+<link rel="canonical" href="https://djyaks.com/">
+<meta name="theme-color" content="#0f0d0b">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://djyaks.com/">
+<meta property="og:site_name" content="DJ Yaks">
+<meta property="og:title" content="DJ Yaks · Música para rezar. Razones para defender la vida.">
+<meta property="og:description" content="Canciones católicas que se rezan cantando y un canal aparte con argumentos claros para defender la vida.">
+<meta property="og:image" content="https://djyaks.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230f0d0b' stroke='%23e8b04a' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%23493d31' stroke-width='2'/%3E%3Ccircle cx='32' cy='32' r='11' fill='%23e8b04a'/%3E%3Ccircle cx='32' cy='32' r='2.5' fill='%230f0d0b'/%3E%3C/svg%3E">
+<link rel="preload" href="fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="hero-880.webp" imagesrcset="hero-480.webp 480w, hero-880.webp 880w" imagesizes="(min-width: 900px) 440px, 100vw">
+<style>
+@font-face{font-family:"Fraunces";src:url(fraunces.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Fraunces";src:url(fraunces-italic.woff2) format("woff2");font-weight:400 600;font-style:italic;font-display:swap}
+@font-face{font-family:"Manrope";src:url(manrope.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+
+:root{
+  --bg:#0f0d0b; --surface:#17130f; --line:#2e2720;
+  --text:#f4ede2; --body:#e2d8c9; --muted:#b9ab97;
+  --gold:#e8b04a; --gold-hover:#f3c46a; --gold-ink:#1a1206; --gold-soft:rgba(232,176,74,.10);
+  --green:#6cc48a; --green-soft:rgba(108,196,138,.10); --green-line:rgba(108,196,138,.38);
+  --f-display:"Fraunces", Georgia, "Times New Roman", serif;
+  --f-body:"Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --r:14px; --wrap:1160px; --gutter:clamp(16px, 4vw, 32px); --section:clamp(72px, 10vw, 128px);
+  --shadow:0 30px 60px -30px rgba(0,0,0,.8);
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:80px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--body);font:400 1.0625rem/1.65 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{color:var(--text);text-wrap:balance}
+p{text-wrap:pretty}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gutter)}
+.skip{position:absolute;left:-9999px;top:12px;z-index:50;background:var(--gold);color:var(--gold-ink);padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+.skip:focus{left:16px}
+.label{font:700 .8125rem/1.2 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 20px}
+.label.g{color:var(--green)}
+
+/* Cabecera */
+.site-header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{display:inline-flex;align-items:center;gap:10px;font:600 1.375rem/1 var(--f-display);color:var(--text);text-decoration:none;white-space:nowrap}
+.brand-disc{width:22px;height:22px;border-radius:50%;flex:none;background:radial-gradient(circle,var(--gold) 0 30%,#0f0d0b 31% 36%,#2a231c 37% 100%);box-shadow:inset 0 0 0 1px #493d31}
+.site-nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.site-nav a{display:inline-block;padding:8px 0;color:var(--muted);font-weight:600;font-size:.9375rem;text-decoration:none}
+.site-nav a:hover{color:var(--text)}
+@media (max-width:560px){.site-nav ul{gap:16px}.site-nav a{font-size:.875rem}.hide-sm{display:none}}
+
+/* Botones */
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font:700 1rem/1 var(--f-body);text-decoration:none;border:1px solid transparent;transition:background-color .2s,border-color .2s,color .2s}
+.btn svg{width:16px;height:16px;flex:none}
+.btn-primary{background:var(--gold);color:var(--gold-ink)}
+.btn-primary:hover{background:var(--gold-hover)}
+.btn-ghost{border-color:var(--line);color:var(--text)}
+.btn-ghost:hover{border-color:var(--muted)}
+
+/* Hero */
+.hero{padding:clamp(40px,7vw,96px) 0 var(--section);overflow:hidden}
+.hero-grid{display:grid;gap:clamp(48px,6vw,80px);align-items:center}
+h1{font-family:var(--f-display);font-weight:500;font-size:clamp(2.5rem,5.2vw + 1rem,5rem);line-height:1.02;letter-spacing:-.02em;margin:0 0 28px;font-variation-settings:"opsz" 144}
+h1 em{font-style:italic;font-weight:400;color:var(--gold)}
+h1 em.g{color:var(--green)}
+.lede{font-size:clamp(1.125rem,.4vw + 1rem,1.3125rem);color:var(--muted);max-width:52ch;margin:0 0 36px}
+.sides{list-style:none;margin:56px 0 0;padding:0;border-top:1px solid var(--line);max-width:560px}
+.sides a{display:grid;grid-template-columns:72px 1fr;column-gap:16px;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.side-tag{grid-row:span 2;align-self:center;font:700 .75rem/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.side-tag.g{color:var(--green)}
+.side-name{font:500 1.375rem/1.25 var(--f-display);color:var(--text);transition:color .2s}
+.side-meta{color:var(--muted);font-size:.9375rem}
+.sides li:first-child a:hover .side-name{color:var(--gold)}
+.sides li:last-child a:hover .side-name{color:var(--green)}
+.hero-figure{position:relative;margin:0;width:100%;max-width:400px}
+.hero-figure img{position:relative;z-index:1;border-radius:var(--r);box-shadow:var(--shadow);width:100%}
+.disc{position:absolute;z-index:0;width:86%;aspect-ratio:1;top:7%;right:-30%;border-radius:50%;
+  background:
+    conic-gradient(from 20deg,transparent 0 30deg,rgba(255,240,215,.07) 50deg,transparent 70deg 200deg,rgba(255,240,215,.05) 220deg,transparent 240deg),
+    repeating-radial-gradient(circle,#211b15 0 1.5px,#110e0b 1.5px 4px);
+  box-shadow:0 0 0 1px #3a3027,var(--shadow)}
+.disc::before{content:"";position:absolute;inset:34%;border-radius:50%;background:radial-gradient(circle,#0f0d0b 0 7%,var(--gold) 8% 100%)}
+.disc::after{content:"";position:absolute;width:5%;height:5%;top:38%;left:48%;border-radius:50%;background:var(--gold-ink);opacity:.55}
+@media (prefers-reduced-motion:no-preference){.disc{animation:spin 30s linear infinite}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-figure figcaption{position:relative;z-index:1;margin-top:14px;color:var(--muted);font:italic 400 1rem/1.4 var(--f-display)}
+@media (min-width:900px){
+  .hero-grid{grid-template-columns:1.3fr 1fr}
+  .hero-figure{justify-self:end;max-width:440px}
+  .disc{right:-50%}
+}
+@media (max-width:899px){
+  .hero-figure{max-width:340px;margin-right:24%}
+  .disc{right:-42%}
+}
+
+/* Secciones de cara */
+.band{padding:var(--section) 0;border-top:1px solid var(--line)}
+.band-alt{background:var(--surface)}
+h2{font-family:var(--f-display);font-weight:500;font-size:clamp(2rem,2.6vw + 1rem,3.25rem);line-height:1.06;letter-spacing:-.015em;margin:0 0 24px;font-variation-settings:"opsz" 144}
+.split{display:grid;gap:clamp(40px,6vw,96px);align-items:start}
+.split-media{margin:0}
+.split-media img{border-radius:var(--r);box-shadow:var(--shadow);width:100%}
+.split-copy p{max-width:60ch;margin:0 0 18px}
+.split-copy .lead{font-size:1.1875rem;color:var(--text)}
+@media (min-width:900px){
+  .split{grid-template-columns:5fr 7fr}
+  .split-rev{grid-template-columns:7fr 5fr}
+  .split-media{position:sticky;top:104px}
+}
+@media (max-width:899px){
+  .split-media img{aspect-ratio:4/3;object-fit:cover;object-position:50% 22%}
+  .split-rev .split-media{order:-1}
+}
+.list-title{font:700 .8125rem/1.2 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:44px 0 14px}
+
+/* Tracklist */
+.tracklist{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.tracklist a,.tracklist .soon{display:grid;grid-template-columns:36px minmax(0,1fr) auto 18px;align-items:center;gap:12px;padding:14px 8px;border-bottom:1px solid var(--line);text-decoration:none;transition:background-color .2s}
+.tracklist .n{color:var(--muted);font-size:.875rem;font-variant-numeric:tabular-nums}
+.tracklist .t{font:500 1.25rem/1.2 var(--f-display);color:var(--text);transition:color .2s}
+.tracklist .h{color:var(--muted);font-size:.9375rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:46vw;text-align:right}
+.tracklist svg{width:18px;height:18px;color:var(--muted);transition:transform .2s,color .2s}
+.tracklist a:hover{background:var(--gold-soft)}
+.tracklist a:hover .t,.tracklist a:hover svg{color:var(--gold)}
+.tracklist a:hover svg{transform:translateX(3px)}
+.tracklist.g a:hover{background:var(--green-soft)}
+.tracklist.g a:hover .t,.tracklist.g a:hover svg{color:var(--green)}
+.tracklist .soon .t{color:var(--muted)}
+.pill{display:inline-block;padding:4px 10px;border:1px solid var(--line);border-radius:999px;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+
+/* Provida */
+.motto{font:italic 400 1.375rem/1.35 var(--f-display);color:var(--green);border-left:2px solid var(--green);padding-left:16px;margin:28px 0 0!important}
+.topics{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.topics li{border:1px solid var(--green-line);color:#d3ecdb;border-radius:999px;padding:7px 14px;font-size:.9375rem;font-weight:600;line-height:1.3}
+
+/* Por qué */
+.why h2{max-width:24ch}
+.why-grid{display:grid;gap:40px;margin-top:56px}
+@media (min-width:900px){.why-grid{grid-template-columns:repeat(3,1fr);gap:48px}}
+.why-grid article{border-top:1px solid var(--line);padding-top:24px}
+.why-grid .num{display:block;color:var(--gold);font:500 .875rem/1 var(--f-body);font-variant-numeric:tabular-nums;margin-bottom:16px}
+.why-grid h3{font:600 1.375rem/1.25 var(--f-display);margin:0 0 12px}
+.why-grid p{margin:0}
+.pull{margin:80px 0 0;padding:0}
+.pull p{font:italic 400 clamp(1.75rem,2.4vw + 1rem,3rem)/1.15 var(--f-display);color:var(--gold);margin:0;max-width:22ch}
+.pull footer{margin-top:16px;color:var(--muted);font-size:.9375rem}
+
+/* Contacto */
+.contact-grid{display:grid;gap:56px}
+@media (min-width:900px){.contact-grid{grid-template-columns:7fr 5fr;align-items:end}}
+.mail{display:inline-block;margin-top:12px;font:500 clamp(1.75rem,3.4vw + 1rem,3.5rem)/1.15 var(--f-display);color:var(--text);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:10px;overflow-wrap:anywhere;transition:color .2s}
+.mail:hover{color:var(--gold)}
+.support{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,4vw,36px)}
+.support h3{font:600 1.5rem/1.2 var(--f-display);margin:0 0 12px}
+.support p{margin:0 0 24px}
+.support .small{margin:20px 0 0;color:var(--muted);font-size:.9375rem}
+
+/* Pie */
+.site-footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:.875rem}
+.footer-inner{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+.footer-inner p{margin:0}
+.footer-inner a{color:var(--muted);text-decoration-color:var(--line);text-underline-offset:4px}
+.footer-inner a:hover{color:var(--text)}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MusicGroup","name":"DJ Yaks","url":"https://djyaks.com/","email":"hello@djyaks.com","genre":["Música católica","Música cristiana"],"description":"Canciones católicas que se rezan cantando y divulgación provida.","sameAs":["https://open.spotify.com/artist/7K5yjziE1SUnOIcURzKq2o","https://music.apple.com/artist/1885266470","https://www.youtube.com/@djyaks","https://www.instagram.com/djyaks.music","https://www.tiktok.com/@djyaks.music","https://soundcloud.com/djyaks-official","https://www.youtube.com/@DJYaks.ProVida","https://www.instagram.com/djyaks.provida","https://www.facebook.com/djyaks.provida"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top"><span class="brand-disc" aria-hidden="true"></span>DJ Yaks</a>
+    <nav class="site-nav" aria-label="Secciones">
+      <ul>
+        <li><a href="#musica">Música</a></li>
+        <li><a href="#provida">Provida</a></li>
+        <li class="hide-sm"><a href="#porque">Por qué</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <section class="hero" id="top" aria-labelledby="hero-t">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="label">Un disco, dos caras</p>
+        <h1 id="hero-t">Música para <em>rezar</em>. Razones para defender la <em class="g">vida</em>.</h1>
+        <p class="lede">Soy productor y director de orquesta de formación, católico y padre de familia. Hago canciones que se rezan cantando. Y en un canal aparte, argumentos claros para defender la vida, creas o no.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="https://open.spotify.com/artist/7K5yjziE1SUnOIcURzKq2o">Escuchar en Spotify</a>
+          <a class="btn btn-ghost" href="#provida">Conocer DJ Yaks Provida</a>
+        </div>
+        <ol class="sides" aria-label="Los dos proyectos">
+          <li><a href="#musica"><span class="side-tag">Cara A</span><span class="side-name">Música católica</span><span class="side-meta">Oración, liturgia y santos</span></a></li>
+          <li><a href="#provida"><span class="side-tag g">Cara B</span><span class="side-name">Divulgación provida</span><span class="side-meta">Ley natural, biología y sentido común</span></a></li>
+        </ol>
+      </div>
+      <figure class="hero-figure">
+        <div class="disc" aria-hidden="true"></div>
+        <img src="hero-880.webp" srcset="hero-480.webp 480w, hero-880.webp 880w" sizes="(min-width: 900px) 440px, 340px" width="880" height="1100" fetchpriority="high" alt="El avatar de DJ Yaks: hombre con barba, gafas de pasta y camisa de lino, al anochecer.">
+        <figcaption>Me ves así: es mi avatar. El protagonista no soy yo.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band" id="musica" aria-labelledby="musica-t">
+    <div class="wrap split">
+      <figure class="split-media">
+        <img src="musica-880.webp" srcset="musica-480.webp 480w, musica-880.webp 880w" sizes="(min-width: 900px) 40vw, 100vw" width="880" height="1100" loading="lazy" decoding="async" alt="DJ Yaks en una terraza con guirnalda de luces al atardecer.">
+      </figure>
+      <div class="split-copy">
+        <p class="label">Cara A · DJ Yaks</p>
+        <h2 id="musica-t">Música católica que se reza cantando</h2>
+        <p class="lead">Canciones pegadizas con teología de verdad: la Eucaristía, la Virgen, los santos, la confesión, la vida eterna.</p>
+        <p>Cada letra sale de la oración, para que al cantarla estés rezando. Y cada día, en redes, una idea de fe con un trozo de canción. Corto, directo y sin ñoñerías.</p>
+        <h3 class="list-title">Escúchalo y síguelo</h3>
+        <ol class="tracklist">
+          <li><a href="https://open.spotify.com/artist/7K5yjziE1SUnOIcURzKq2o"><span class="n">01</span><span class="t">Spotify</span><span class="h">DJ Yaks</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="https://music.apple.com/artist/1885266470"><span class="n">02</span><span class="t">Apple Music</span><span class="h">DJ Yaks</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="https://www.youtube.com/@djyaks"><span class="n">03</span><span class="t">YouTube</span><span class="h">@djyaks</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="https://www.instagram.com/djyaks.music"><span class="n">04</span><span class="t">Instagram</span><span class="h">@djyaks.music</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="https://www.tiktok.com/@djyaks.music"><span class="n">05</span><span class="t">TikTok</span><span class="h">@djyaks.music</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="https://soundcloud.com/djyaks-official"><span class="n">06</span><span class="t">SoundCloud</span><span class="h">djyaks-official</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="provida" aria-labelledby="provida-t">
+    <div class="wrap split split-rev">
+      <div class="split-copy">
+        <p class="label g">Cara B · DJ Yaks Provida</p>
+        <h2 id="provida-t">Razones para defender la vida</h2>
+        <p class="lead">Un canal aparte, para cualquiera, crea o no. Hablo desde la ley natural, la biología y el sentido común: lo que se puede razonar sin abrir la Biblia.</p>
+        <p>Está pensado para el que duda, para el joven que solo ha oído una versión y no sabe qué responder, y para las asociaciones que quieran usar los vídeos y las canciones.</p>
+        <p class="motto">Firmes con las ideas. Nunca contra las personas.</p>
+        <h3 class="list-title">Un tema cada mes</h3>
+        <ul class="topics">
+          <li>Aborto</li>
+          <li>Anticonceptivos y métodos naturales</li>
+          <li>Fecundación in vitro</li>
+          <li>Afectividad y noviazgo</li>
+          <li>Eutanasia y final de la vida</li>
+        </ul>
+        <h3 class="list-title">Síguelo</h3>
+        <ol class="tracklist g">
+          <li><a href="https://www.youtube.com/@DJYaks.ProVida"><span class="n">01</span><span class="t">YouTube</span><span class="h">@DJYaks.ProVida</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="https://www.instagram.com/djyaks.provida"><span class="n">02</span><span class="t">Instagram</span><span class="h">@djyaks.provida</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="https://www.facebook.com/djyaks.provida"><span class="n">03</span><span class="t">Facebook</span><span class="h">djyaks.provida</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><span class="soon"><span class="n">04</span><span class="t">TikTok</span><span class="pill">Pronto</span><span aria-hidden="true"></span></span></li>
+        </ol>
+      </div>
+      <figure class="split-media">
+        <img src="provida-880.webp" srcset="provida-480.webp 480w, provida-880.webp 880w" sizes="(min-width: 900px) 40vw, 100vw" width="880" height="1100" loading="lazy" decoding="async" alt="DJ Yaks explicando algo con las manos en un parque, junto a un sauce.">
+      </figure>
+    </div>
+  </section>
+
+  <section class="band band-alt why" id="porque" aria-labelledby="porque-t">
+    <div class="wrap">
+      <p class="label">Por qué hago esto</p>
+      <h2 id="porque-t">No soy un santo ni un vidente. Soy un padre de familia que le roba horas al sueño.</h2>
+      <div class="why-grid">
+        <article>
+          <span class="num">01</span>
+          <h3>Por qué música</h3>
+          <p>Llevo la música dentro desde siempre, pero durante años no pude sacar lo que tenía en la cabeza: la técnica me frenaba. Con la inteligencia artificial, por fin puedo. Y creo que la Virgen me lo pidió: poner música a las verdades de la fe para que se redescubran vivas, hoy.</p>
+        </article>
+        <article>
+          <span class="num">02</span>
+          <h3>Por qué provida</h3>
+          <p>Porque muchos jóvenes solo han oído una versión y no tienen con qué responder. No hace falta ser creyente para defender la vida: basta la razón. Quiero dar argumentos claros, cortos y sin odio, para que cualquiera pueda defenderlos en clase, en el trabajo o en casa.</p>
+        </article>
+        <article>
+          <span class="num">03</span>
+          <h3>Por qué un avatar</h3>
+          <p>Porque el protagonista no soy yo. Las letras salen de mi oración; la música, las voces y los vídeos se producen con herramientas de inteligencia artificial. Prefiero que mires el mensaje, no la cara.</p>
+        </article>
+      </div>
+      <blockquote class="pull">
+        <p>Duro con el pecado, nunca con el pecador.</p>
+        <footer>La regla de todo lo que publico.</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="band" id="contacto" aria-labelledby="contacto-t">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="label">Contacto</p>
+        <h2 id="contacto-t">Escríbeme</h2>
+        <p>Asociaciones, parroquias, colegios, medios o cualquiera que quiera usar una canción o un vídeo.</p>
+        <a class="mail" href="mailto:hello@djyaks.com">hello@djyaks.com</a>
+      </div>
+      <div class="support">
+        <h3>Apoya el proyecto</h3>
+        <p>Si lo que hago te ayuda, puedes sostenerlo.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="https://ko-fi.com/djyaks">Ko-fi</a>
+          <a class="btn btn-ghost" href="https://paypal.me/DJYaks">PayPal</a>
+        </div>
+        <p class="small">Y si no puedes, comparte una canción. También ayuda.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© 2026 DJ Yaks</p>
+    <p>Esta web no usa cookies ni rastreo.</p>
+    <p><a href="mailto:hello@djyaks.com">hello@djyaks.com</a></p>
+  </div>
+</footer>
+</body>
+</html>
